@@ -1,0 +1,6 @@
+Airport,Airline,Weather,Distance,Delay
+Delhi,IndiGo,Clear,1200,0
+Mumbai,Air India,Rain,1500,1
+Chennai,SpiceJet,Fog,900,1
+Bangalore,Vistara,Clear,700,0
+Hyderabad,IndiGo,Storm,1600,1
